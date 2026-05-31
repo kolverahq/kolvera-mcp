@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.kolvera/kolvera",
+  "description": "AI sales & BD platform for Australian recruiters: search, enrich, campaign, deep research.",
+  "version": "1.0.1",
+  "websiteUrl": "https://www.kolvera.io",
+  "repository": {
+    "url": "https://github.com/kolverahq/kolvera-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.kolvera.io/mcp"
+    }
+  ]
+}
